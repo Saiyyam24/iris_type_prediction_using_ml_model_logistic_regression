@@ -1,2 +1,1 @@
 # iris_type_prediction_using_ml_model_logistic_regression
-# iris_type_prediction_using_ml_model_logistic_regression
